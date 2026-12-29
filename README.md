@@ -1,32 +1,29 @@
-# Awesome Denmark Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Denmark Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation](#transportation)
+- [Destinations & Regions](#destinations-regions)
+  - [Copenhagen & Capital Region](#copenhagen-capital-region)
+  - [Funen & Central Denmark](#funen-central-denmark)
+  - [Jutland & West Coast](#jutland-west-coast)
+- [Cycling & Outdoor Networks](#cycling-outdoor-networks)
+- [Digital Nomad & Remote Work](#digital-nomad-remote-work)
+- [Safety & Emergency Services](#safety-emergency-services)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Denmark, covering official portals, transport, region guides, cycling networks, and remote work resources.
 
 Denmark is a charming Scandinavian destination celebrated for its innovative design, sustainable urban living, historic Viking heritage, and picturesque coastal islands. This list is intended for cultural travelers, urban design enthusiasts, cycling tourists, and historic explorers.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation](#transportation)
-- [Destinations & Regions](#destinations--regions)
-  - [Copenhagen & Capital Region](#copenhagen--capital-region)
-  - [Funen & Central Denmark](#funen--central-denmark)
-  - [Jutland & West Coast](#jutland--west-coast)
-- [Cycling & Outdoor Networks](#cycling--outdoor-networks)
-- [Digital Nomad & Remote Work](#digital-nomad--remote-work)
-- [Safety & Emergency Services](#safety--emergency-services)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -97,7 +94,7 @@ Practical advice on emergency contacts, maritime safety, and local regulations.
 - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
 - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
